@@ -1,8 +1,8 @@
-<h2><img src="https://capsule-render.vercel.app/api?type=waving&color=0:326CE5,100:7B42BC&height=140&section=header&text=Welcome%20to%20my%20GitHub&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%" /><br/>Hi, I'm Wookjin Jung</h2>
+<h2><img src="https://capsule-render.vercel.app/api?type=waving&color=0:326CE5,100:7B42BC&height=140&section=header&text=Welcome%20to%20My%20GitHub%20%F0%9F%91%8B&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%" /><br/>Hi, I'm Wookjin Jung</h2>
 
-DevOps Engineer at [Onbloc](https://github.com/onbloc) and [GnoSwap](https://github.com/gnoswap-labs).
+DevOps & SRE at [Onbloc](https://github.com/onbloc) and [GnoSwap](https://github.com/gnoswap-labs).
 
-I operate blockchain nodes on [gno.land](https://gno.land) and [Cosmos](https://cosmos.network), along with the EKS clusters that run our services. I mostly work with Terraform, GitOps on Argo CD, and Prometheus, Loki, and Tempo for observability.
+I run the infrastructure behind our services, from EKS clusters to blockchain nodes. I mostly work with Terraform, GitOps on Argo CD, and Prometheus, Loki, and Tempo for observability.
 
 <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,githubactions,prometheus,grafana,go,python" width="360" />
 
@@ -19,7 +19,15 @@ I operate blockchain nodes on [gno.land](https://gno.land) and [Cosmos](https://
   <img src="https://github-stats-extended.vercel.app/api?username=wookja-0&show_icons=true&hide_rank=true&hide=stars,issues,commits,contribs&show=contributions,prs_merged,all_time_contribs&bg_color=ffffff&border_color=d1d9e0&title_color=0969da&icon_color=326CE5&text_color=1f2328" alt="GitHub stats" />
 </picture>
 
-## My Services
+## What I Run at Work
+
+- **[GnoSwap](https://gnoswap.io)** — DEX on gno.land
+- **[Gnoscan](https://gnoscan.io)** — block explorer for gno.land mainnet and testnet
+- **Platform** — EKS clusters and Kafka that run the APIs and chain indexing pipelines behind both
+- **gno.land RPC & indexer** — public RPC nodes in the US and Korea, and a GraphQL indexer for chain data
+- **Validators** — [gno.land](https://gno.land), [Cosmos](https://cosmos.network), [AtomOne](https://atom.one)
+
+## Open Source
 
 - **[cometbft-mcp](https://github.com/wookja-0/cometbft-mcp)** — read-only MCP server that lets AI agents check CometBFT and Cosmos validators: signing, jail risk, stalled consensus, upgrades. Tested on 11 mainnets · [Glama](https://glama.ai/mcp/servers/wookja-0/cometbft-mcp)
 - **[gno-wrapped](https://gnowrapped.wookjin.cloud)** — Spotify Wrapped-style recap for gno.land Mainnet Season 1 · [repo](https://github.com/wookja-0/gno-wrapped)
