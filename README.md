@@ -30,7 +30,7 @@ I run the infrastructure behind our services, from EKS clusters to blockchain no
 ## Open Source
 
 - **[cometbft-mcp](https://github.com/wookja-0/cometbft-mcp)** — read-only MCP server that lets AI agents check CometBFT and Cosmos validators: signing, jail risk, stalled consensus, upgrades. Tested on 11 mainnets · [Glama](https://glama.ai/mcp/servers/wookja-0/cometbft-mcp)
-- **[gno-wrapped](https://gnowrapped.wookjin.cloud)** — Spotify Wrapped-style recap for gno.land Mainnet Season 1 · [repo](https://github.com/wookja-0/gno-wrapped)
+- **[Realm Wrapped](https://realmwrapped.wookjin.cloud)** — season recap for gno.land Mainnet Season 1, signed into an on-chain yearbook that draws your card. [Builder Award](https://dorahacks.io/hackathon/gnome-tavern/winner) at Gnome Tavern · [repo](https://github.com/wookja-0/realm-wrapped)
 - **[whyisitdown](https://github.com/wookja-0/whyisitdown)** — CLI that checks DNS, TCP, TLS, and HTTP in one run
 
 ## Contact
