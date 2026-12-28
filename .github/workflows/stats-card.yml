@@ -38,6 +38,12 @@ jobs:
           core_version: "2.3.1"
           fail_on_error: "true"
 
+      - name: Relabel contributed-to count
+        run: |
+          sed -i 's/Contributed to (all time):/Public repos contributed to:/g' profile/stats-dark.svg profile/stats-light.svg
+          grep -q 'Public repos contributed to:' profile/stats-dark.svg
+          grep -q 'Public repos contributed to:' profile/stats-light.svg
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
