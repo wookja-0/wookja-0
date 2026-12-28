@@ -15,8 +15,8 @@ I run the infrastructure behind our services, from EKS clusters to blockchain no
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=wookja-0&show_icons=true&hide_rank=true&hide=stars,issues,commits,contribs&show=contributions,prs_merged,all_time_contribs&bg_color=0d1117&border_color=3d444d&title_color=8FA8F0&icon_color=4493f8&text_color=c9d1d9" />
-  <img src="https://github-stats-extended.vercel.app/api?username=wookja-0&show_icons=true&hide_rank=true&hide=stars,issues,commits,contribs&show=contributions,prs_merged,all_time_contribs&bg_color=ffffff&border_color=d1d9e0&title_color=0969da&icon_color=326CE5&text_color=1f2328" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+  <img src="./profile/stats-light.svg" alt="GitHub stats" />
 </picture>
 
 ## What I Run at Work
